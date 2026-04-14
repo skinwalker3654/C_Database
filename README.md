@@ -27,8 +27,8 @@ It support **CROUD OPARATIONS**
 
 ### Get the reposetory:
 ```bash
-git clone https://github.com/skinwalker3654/C_DATABASE
-cd C_DATABASE
+git clone https://github.com/skinwalker3654/c_database
+cd c_database
 ```
 ### build and run:
 ```bash
@@ -40,7 +40,7 @@ make run
 make debug
 make rundebug  # GDB tool is required
 ```
-### when you want to delete the executables:
+### when you want to delete the executable:
 ```bash
 make clean
 ```
