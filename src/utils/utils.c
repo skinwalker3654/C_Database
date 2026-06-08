@@ -286,35 +286,36 @@ void delete_operations(Student_list **nodes,char *operation,float number) {
         printf(RED"Type: 'DELETE HELP' for more details.\n\n"RESET);
     }
 }
+
 void help_show_commands() {
     printf(LBLUE"\nCommands:\n"RESET);
-    printf(LBLUE"  insert <id> <name> <grade>   | Adds students to the database\n"RESET);
-    printf(LBLUE"  update <id> <new_grade>      | Updates students grade by the ID\n"RESET);
-    printf(LBLUE"  rename <id> <new_name>       | Updates the name of the student\n"RESET);
-    printf(LBLUE"  DELETE HELP                  | Shows you every usage of <delete> command\n"RESET);
-    printf(LBLUE"  SELECT HELP                  | Shows you every usage of <select> command\n"RESET);
-    printf(LBLUE"  version                      | Shows the current version of the program\n"RESET);
-    printf(LBLUE"  average                      | Prints students average grade\n"RESET);
-    printf(LBLUE"  count                        | Prints student count\n"RESET);
-    printf(LBLUE"  cls                          | Clears the terminal\n"RESET);
-    printf(LBLUE"  min                          | Finds the student with the minimum grade\n"RESET);
-    printf(LBLUE"  max                          | Finds the student with the maximum grade\n"RESET);
-    printf(LBLUE"  help                         | Shows this panel\n"RESET);
-    printf(LBLUE"  exit                         | Exits the program\n\n"RESET);
+    printf(GREEN"  insert "CYAN"<id> <name> <grade>"RESET "   | Adds students to the database\n");
+    printf(GREEN"  update "CYAN"<id> <new_grade>"RESET "      | Updates student grade by the ID\n");
+    printf(GREEN"  rename "CYAN"<id> <new_name>"RESET "       | Updates the name of the student\n");
+    printf(BLUE"  DELETE HELP"RESET "                  | Shows every usage of delete command\n");
+    printf(BLUE"  SELECT HELP"RESET "                  | Shows every usage of select command\n");
+    printf(GREEN"  version"RESET "                      | Shows current version of the program\n");
+    printf(GREEN"  average"RESET "                      | Prints students average grade\n");
+    printf(GREEN"  count"RESET "                        | Prints student count\n");
+    printf(GREEN"  cls"RESET "                          | Clears the terminal\n");
+    printf(GREEN"  min"RESET "                          | Finds student with minimum grade\n");
+    printf(GREEN"  max"RESET "                          | Finds student with maximum grade\n");
+    printf(GREEN"  help"RESET "                         | Shows this panel\n");
+    printf(RED"  exit"RESET "                         | Exits the program\n\n");
 }
 
 void help_show_select_command() {
-    printf(LBLUE"\n3 usages:\n"RESET);
-    printf(LBLUE"  select                | Prints all the students in the list\n"RESET);
-    printf(LBLUE"  select <name>         | Prints the student with this name\n"RESET);
-    printf(LBLUE"  select <op> <grade>   | Prints students with grade [<|>|=] than <grade>\n"RESET);
-    printf(LBLUE"\n\nAvailable OP: '>', '<', '='\n\n"RESET);
+    printf(LBLUE"\nSELECT command usage:\n"RESET);
+    printf(GREEN"  select"RESET "                | Prints all students\n");
+    printf(GREEN"  select "CYAN"<name>"RESET "         | Prints student by name\n");
+    printf(GREEN"  select "BLUE"<op>"CYAN" <grade>"RESET "   | Filters by grade condition\n");
+    printf(LBLUE"\nAvailable OP: "BLUE"> < =\n\n"RESET);
 }
 
 void help_show_delete_command() {
-    printf(LBLUE"\n3 usages:\n"RESET);
-    printf(LBLUE"  delete                | Deletes all the students in the list\n"RESET);
-    printf(LBLUE"  delete <id>           | Deletes the student with this ID\n"RESET);
-    printf(LBLUE"  delete <op> <grade>   | Deletes students with grade [<|>|=] than <grade>\n"RESET);
-    printf(LBLUE"\n\nAvailable OP: '>', '<', '='\n\n"RESET);
+    printf(LBLUE"\nDELETE command usage:\n"RESET);
+    printf(RED"  delete"RESET "                | Deletes ALL students (danger)\n");
+    printf(RED"  delete "CYAN"<id>"RESET "           | Deletes student by ID\n");
+    printf(RED"  delete "BLUE"<op>"CYAN" <grade>"RESET "   | Deletes by grade condition\n");
+    printf(LBLUE"\nAvailable OP: "BLUE"> < =\n\n"RESET);
 }
